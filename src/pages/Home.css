@@ -1,0 +1,69 @@
+/* RESET */
+* {
+  box-sizing: border-box;
+}
+
+/* PAGE BACKGROUND */
+.home {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #020617);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+/* MAIN TITLE */
+.home h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+  color: #38bdf8;
+  max-width: 900px;
+}
+
+/* SUB TEXT */
+.home p {
+  font-size: 18px;
+  color: #cbd5f5;
+  max-width: 700px;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+/* GET STARTED BUTTON */
+.get-started {
+  padding: 14px 40px;
+  font-size: 18px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+  color: #020617;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.get-started:hover {
+  transform: scale(1.08);
+  box-shadow: 0 12px 30px rgba(56, 189, 248, 0.45);
+}
+
+/* REMOVE OUTLINE */
+.get-started:focus {
+  outline: none;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .home h1 {
+    font-size: 28px;
+  }
+
+  .home p {
+    font-size: 16px;
+  }
+}

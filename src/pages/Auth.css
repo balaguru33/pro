@@ -1,0 +1,38 @@
+.auth-bg {
+  height: 100vh;
+  background: linear-gradient(135deg, #6a8cff, #b87cff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-card {
+  background: white;
+  width: 360px;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+.auth-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.auth-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg,#5f7cff,#9b5cff);
+  border: none;
+  color: black;
+  border-radius: 25px;
+  font-size: 16px;
+}

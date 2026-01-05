@@ -1,0 +1,2 @@
+.result { height: 90vh; display: flex; justify-content: center; align-items: center; background: #d1fae5; }
+.result-card { background: white; padding: 40px; border-radius: 14px; text-align: center; }
